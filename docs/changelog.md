@@ -44,3 +44,8 @@ this file wins.
   unreadable, failed.
 - Why: ingestion continues after extraction (redaction, token count), so
   `ready` means fully prepared for screening.
+
+# Open items:
+- TODO(gateway milestone): add contract "provider libraries only in llm_gateway"
+- (forbid groq/openai outside app.llm_gateway) once llm_gateway exists
+- and the provider library is installed.
