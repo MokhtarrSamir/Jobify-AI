@@ -6,6 +6,8 @@ dependencies = [
     "celery>=5.7.0",
     "fastapi>=0.168.3",
     "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.10",
+    "pydantic-settings>=2.16.4",
     "redis>=8.2.1",
     "sqlalchemy>=2.1.10",
     "uvicorn[standard]>=0.58.0",
@@ -28,6 +30,7 @@ src = ["app", "tests"]
 select = ["E", "F", "I", "B", "UP"]
 
 [tool.mypy]
+plugins = ["pydantic.mypy"]
 python_version = "3.12"
 strict = true
 packages = ["app"]
